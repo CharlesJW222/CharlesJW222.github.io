@@ -49,6 +49,9 @@ I am always open to research discussions and collaborations. Please feel free to
 
 
 # 🔥 News
+- *2026.12*: &nbsp; 📝 Invited as a **Journal Referee** for **IEEE Transactions on Information Forensics and Security (TIFS)**.
+- *2026.11*: &nbsp; 📝 Invited as a **Reviewer** for **ICML 2027**.
+- *2026.11*: &nbsp; 📝 Invited as a **Reviewer** for **CVPR 2027**.
 - *2026.10*: &nbsp; 🎤 Gave an invited talk on **Trustworthy AI Agents and Multi-Agent Systems** at the **CBG Cloud Service Ireland AI Applications Workshop**, hosted by **Huawei Ireland Research Centre**.
 - *2026.08*: &nbsp; 🎤 Gave an invited talk at the **AI & Cyber Security Track of the 7th ABCP Annual Conference**, University of Cambridge.
 - *2026.07*: &nbsp; 🏆 Honoured to share that my first-author paper, “Lying with Truths,” received an **Outstanding Paper Award** at **ACL 2026**.
@@ -216,6 +219,7 @@ I am always open to research discussions and collaborations. Please feel free to
 - **\*ACL** -->   
 
 ## Journal Reviewing
+- **IEEE Transactions on Information Forensics and Security (TIFS)**
 - **IEEE Transactions on Neural Networks and Learning Systems (TNNLS)**  
 - **ACM Transactions on Software Engineering and Methodology (TOSEM)**  
 - **IEEE Internet of Things Journal (IoTJ)**  
@@ -228,7 +232,7 @@ I am always open to research discussions and collaborations. Please feel free to
 - **AAAI 2026/2027**  
 - **AAMAS 2026**  
 - **NeurIPS 2025/2026**  
-- **ICML 2025**  
+- **ICML 2025/2027**
 - **UKAIRS 2025**
 - **ECAI 2024**
 <!--# 💻 Internships - *2019.05 - 2020.02*, [Lorem](https://github.com/), China.-->
